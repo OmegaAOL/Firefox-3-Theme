@@ -2,6 +2,8 @@
 
 This repository is preserved as a historical archive of my work from many years ago. It does not reflect my current abilities, skill set or direction. I recommend everybody reading this to update to at least Firefox 115 and use [the Echelon theme](https://github.com/echelon-theme/echelon).
 
+However, if you are stuck on a legacy browser like Mypal68 or another older version of Firefox Quantum, this theme is your only option, so keep reading.
+
 # Firefox 3 Theme
 
 This is a theme for Firefox Quantum PHOTON (57 to 88) to look like Firefox 3. 
